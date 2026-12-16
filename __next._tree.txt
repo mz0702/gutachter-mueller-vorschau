@@ -1,8 +1,8 @@
-:HL["/gutachter-mueller-vorschau/_next/static/chunks/0i8s1vtx46i8y.css","style"]
+:HL["/gutachter-mueller-vorschau/_next/static/chunks/256l54shj27w1.css","style"]
 :HL["/gutachter-mueller-vorschau/_next/static/media/albert_sans_latin-s.p.30a_ou6vtcpon.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/gutachter-mueller-vorschau/img/logo-original.png","image"]
 :HL["/gutachter-mueller-vorschau/img/3d/hero-light.webp","image"]
 :HL["/gutachter-mueller-vorschau/img/3d/car-turn/000.webp","image",{"imageSrcSet":"/gutachter-mueller-vorschau/img/3d/car-turn-s/000.webp 960w, /gutachter-mueller-vorschau/img/3d/car-turn/000.webp 2200w, /gutachter-mueller-vorschau/img/3d/car-turn/still.webp 3520w","imageSizes":"(min-width: 900px) 92vw, 128vw","fetchPriority":"high"}]
 :HL["/gutachter-mueller-vorschau/img/3d/car-top.webp","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"vpqukOZt_PSB656roDNj8","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"TnB4OpsBK2Se_rl4-DFmK","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
