@@ -1,4 +1,4 @@
-:HL["/gutachter-mueller-vorschau/_next/static/chunks/256l54shj27w1.css","style"]
+:HL["/gutachter-mueller-vorschau/_next/static/chunks/28zrwednwjw-x.css","style"]
 :HL["/gutachter-mueller-vorschau/_next/static/media/albert_sans_latin-s.p.30a_ou6vtcpon.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/gutachter-mueller-vorschau/img/logo-original.png","image"]
 :HL["/gutachter-mueller-vorschau/img/3d/car-high.webp","image"]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"kundenberatung","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"leistungen","h":262208,"c":"$Q2"}]]
-0:{"b":"TnB4OpsBK2Se_rl4-DFmK","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"ZLR9E1oKabQpkHG5aHnbB","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
