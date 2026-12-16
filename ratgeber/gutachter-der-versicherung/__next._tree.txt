@@ -1,7 +1,7 @@
-:HL["/gutachter-mueller-vorschau/_next/static/chunks/2n_3_clagzh3q.css","style"]
+:HL["/gutachter-mueller-vorschau/_next/static/chunks/0i8s1vtx46i8y.css","style"]
 :HL["/gutachter-mueller-vorschau/_next/static/media/albert_sans_latin-s.p.30a_ou6vtcpon.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/gutachter-mueller-vorschau/img/logo-original.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"gutachter-der-versicherung","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"ratgeber","h":262208,"c":"$Q2"}]]
-0:{"b":"o57dyT-StxMgQ8gZOYywT","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"vpqukOZt_PSB656roDNj8","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
