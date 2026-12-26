@@ -1,7 +1,7 @@
-:HL["/gutachter-mueller-vorschau/_next/static/chunks/061rv365lmlae.css","style"]
+:HL["/gutachter-mueller-vorschau/_next/static/chunks/320wgk7qwni6s.css","style"]
 :HL["/gutachter-mueller-vorschau/_next/static/media/albert_sans_latin-s.p.30a_ou6vtcpon.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/gutachter-mueller-vorschau/img/logo-original.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"qualifications","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"en","h":48,"c":"$Q2"}]]
-0:{"b":"ymRJCZhBJspKTXXhpgW6Z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"CeOmnYdVCZUy_8GHT_BCj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,8 +1,8 @@
-:HL["/gutachter-mueller-vorschau/_next/static/chunks/061rv365lmlae.css","style"]
+:HL["/gutachter-mueller-vorschau/_next/static/chunks/320wgk7qwni6s.css","style"]
 :HL["/gutachter-mueller-vorschau/_next/static/media/albert_sans_latin-s.p.30a_ou6vtcpon.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/gutachter-mueller-vorschau/img/logo-original.png","image"]
 :HL["/gutachter-mueller-vorschau/img/oldtimer-rot.webp","image",{"fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":"wertgutachten","h":64,"c":"$Q3"}]]
-1:[["children",{"s":"(de)","h":48,"c":"$Q2"}]]
-0:{"b":"ymRJCZhBJspKTXXhpgW6Z","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+2:[["children",{"s":{"n":"leistung","t":"d","k":"wertgutachten","s":["ablauf","datenschutz","einsatzgebiet","en","impressum","kontakt","llms.txt","ratgeber","ueber-uns"]},"h":131136,"c":"$Q3"}]]
+1:[["children",{"s":"(de)","h":262192,"c":"$Q2"}]]
+0:{"b":"CeOmnYdVCZUy_8GHT_BCj","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
