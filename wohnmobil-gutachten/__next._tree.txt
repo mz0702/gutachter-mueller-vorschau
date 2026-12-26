@@ -1,0 +1,7 @@
+:HL["/gutachter-mueller-vorschau/_next/static/chunks/3hdi8_yy2scpe.css","style"]
+:HL["/gutachter-mueller-vorschau/_next/static/media/albert_sans_latin-s.p.30a_ou6vtcpon.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/gutachter-mueller-vorschau/img/logo-original.png","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"leistung","t":"d","k":"wohnmobil-gutachten","s":["ablauf","datenschutz","einsatzgebiet","en","impressum","kontakt","llms.txt","ratgeber","ueber-uns"]},"h":131136,"c":"$Q3"}]]
+1:[["children",{"s":"(de)","h":262192,"c":"$Q2"}]]
+0:{"b":"XrcXSD0q-Ok4Og1UiUbZc","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
